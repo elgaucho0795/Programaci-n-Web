@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto - Escuela de Defensa Personal</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">Escuela de Defensa Personal</h1>
+    <nav>
+      <a href="../index.html">Inicio</a>
+        <a href="sobre.html">Sobre Nosotros</a>
+        <a href="clases.html">Clases</a>
+        <a href="horarios.html">Horarios</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="faq.html">Preguntas</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="contenido">
+    <h2>Contacto</h2>
+    <p>¿Querés inscribirte o tenés alguna consulta? Completá el formulario y te respondemos a la brevedad.</p>
+
+    <div class="contact-grid">
+      <form class="contact-form" action="#" method="post">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com">
+
+        <label for="telefono">Teléfono (opcional)</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="+54 9 ...">
+
+        <label for="clase">Interés en</label>
+        <select id="clase" name="clase">
+          <option value="adultos">Defensa para Adultos</option>
+          <option value="ninos">Defensa para Niños</option>
+          <option value="femenina">Defensa Femenina</option>
+          <option value="intensivo">Entrenamiento Intensivo</option>
+          <option value="online">Clase Online</option>
+        </select>
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribí tu consulta..."></textarea>
+
+        <button type="submit" class="btn">Enviar Mensaje</button>
+      </form>
+
+      <aside class="contact-info">
+        <h3>Datos de la escuela</h3>
+        <p><strong>Dirección:</strong> Calle Ejemplo 123, Salta</p>
+        <p><strong>Teléfono:</strong> +54 387 123-4567</p>
+        <p><strong>Email:</strong> info@escueladefensa.com</p>
+
+        <h3>Horarios de atención</h3>
+        <p>Lunes a Viernes: 10:00 - 21:00</p>
+        <p>Sábados: 09:00 - 13:00</p>
+
+        <div style="margin-top:20px;">
+          <a href="tienda.html" class="btn">Inscribite ahora</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Escuela de Defensa Personal - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
