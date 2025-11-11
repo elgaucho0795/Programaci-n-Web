@@ -1,0 +1,109 @@
+/* --- Estilos básicos --- */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  color: white;
+}
+
+
+
+/* --- Estilos del Carrusel --- */
+.carrusel-contenedor {
+  width: 800px;
+  max-width: 90vw;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Slides --- */
+
+/* Por defecto, TODOS los slides están ocultos */
+.slide {
+  display: none;
+}
+
+/* El slide que tenga la clase .active SÍ se mostrará */
+.slide.active {
+  display: block;
+}
+
+/* Animación suave de "fade in" */
+.slide.active img {
+  width: 100%;
+  display: block;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0.7; }
+  to { opacity: 1; }
+}
+
+/* --- Botones (Flechas) --- */
+.boton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(255, 255, 255, 0.7);
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.boton:hover {
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.boton-prev {
+  left: 15px;
+}
+
+.boton-next {
+  right: 15px;
+}
+
+/* --- Puntos de Navegación --- */
+.dots-container {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #fff;
+  opacity: 0.6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.dot:hover {
+  opacity: 1;
+}
+
+/* El punto que tenga la clase .active se verá diferente */
+.dot.active {
+  opacity: 1;
+  background-color: #007aff;
+  transform: scale(1.1);
+}

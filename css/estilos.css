@@ -1,11 +1,10 @@
 /* ========== ESTILOS GENERALES ========== */
-body {
+.bodypage {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #111;
-    color: white;
+    color: white;
 }
-
 a {
     text-decoration: none;
 }
@@ -48,6 +47,7 @@ nav a:hover {
     margin: auto;
     background-color: #1c1c1c;
     border-radius: 8px;
+    color: white
 }
 
 /* ========== HÉROE / PORTADA ========== */
@@ -229,6 +229,7 @@ footer {
   padding: 18px;
   border-radius: 8px;
   border: 1px solid #2a2a2a;
+    color: white
 }
 
 /* Responsivo contacto */
@@ -343,4 +344,115 @@ footer {
   background: linear-gradient(180deg, #c50f0f 0%, #8b0b0b 100%);
   border: none;
   box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+/* ==== VIDEOS ==== */
+.videos-section {
+  padding: 50px 5%;
+  text-align: center;
+  background-color:black;
+    
+}
+
+.videos-section h1 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #222;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.videos-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.video-item {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 380px;
+}
+
+.video-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.video-item video {
+  width: 100%;
+  height: auto;
+  border-bottom: 2px solid #eaeaea;
+}
+
+.video-item h3 {
+  margin: 15px 0;
+  font-size: 1.1em;
+  color: #333;
+}
+
+/* ==== EVENTOS ==== */
+.eventos-section {
+  padding: 50px 5%;
+  background-color: black;
+  text-align: center;
+}
+
+.eventos-section h1 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #222;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.eventos-lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.evento-card {
+  background: #f7f7f7;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  width: 320px;
+  padding: 20px;
+  text-align: left;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.evento-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.evento-card h3 {
+  font-size: 1.3em;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.evento-card p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.evento-card strong {
+  color: #111;
+}
+
+/* ==== NAVBAR ACTIVO ==== */
+.nav-links a.activo {
+  color: #ff3c00;
+  font-weight: bold;
+}
+
+.titulo {
+    color: white !important;
 }

@@ -4,11 +4,12 @@
   <meta charset="UTF-8">
   <title>Galería - Escuela de Defensa Personal</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <header>
     <h1 class="logo">Escuela de Defensa Personal</h1>
-    <nav>
+     <nav>
       <a href="../index.html">Inicio</a>
         <a href="sobre.html">Sobre Nosotros</a>
         <a href="clases.html">Clases</a>
@@ -17,28 +18,48 @@
         <a href="faq.html">Preguntas</a>
         <a href="galeria.html">Galería</a>
         <a href="contacto.html">Contacto</a>
+        <a href="videos.html">Videos</a>
+        <a href="eventos.html">Eventos</a>
     </nav>
   </header>
 
-  <section class="contenido">
-    <h2>Galería</h2>
-    <p>Aquí van algunas fotos del dojo, entrenamientos y eventos. (Por ahora hay espacios reservados para las imágenes.)</p>
+<section class="carru">
+      <h1>Galeria de fotos </h1>
 
-    <div class="gallery-grid">
-      <!-- Cada .gallery-item es un bloque gris - reemplazá con <img src="../img/tu-imagen.jpg"> cuando tengas fotos -->
-      <div class="gallery-item"><div class="placeholder">Imagen 1</div></div>
-      <div class="gallery-item"><div class="placeholder">Imagen 2</div></div>
-      <div class="gallery-item"><div class="placeholder">Imagen 3</div></div>
-      <div class="gallery-item"><div class="placeholder">Imagen 4</div></div>
-      <div class="gallery-item"><div class="placeholder">Imagen 5</div></div>
-      <div class="gallery-item"><div class="placeholder">Imagen 6</div></div>
+  <div class="carrusel-contenedor">
+    
+    <div class="slide">
+      <img src="/img/galeria/galeria1.png" alt="defensa niña">
+    </div>
+    
+    <div class="slide">
+      <img src="/img/galeria/galeria2.png" alt="actividades escuela">
+    </div>
+    
+    <div class="slide">
+      <img src="/img/galeria/galeria3.png" alt="actividades escuela 2">
     </div>
 
-    <p style="margin-top:20px;">Cuando tengas las fotos en el móvil, subilas a la carpeta <code>img/</code> y reemplazá cada bloque por: <code>&lt;img src="../img/nombre.jpg" alt="...">&lt;/code></p>
-  </section>
+    <div class="slide">
+      <img src="/img/galeria/galeria4.png" alt="defensa de mujeres">
+    </div>
+    
+    <div class="slide">
+      <img src="/img/galeria/galeria5.png" alt="defensa de mujeres">
+    </div>
+    
+    <button class="boton boton-prev">‹</button>
+    <button class="boton boton-next">›</button>
+
+    <div class="dots-container"></div>
+
+  </div>
+
+</section>
 
   <footer>
-    <p>© 2025 Escuela de Defensa Personal - Todos los derechos reservados</p>
+    <p class="titulo">© 2025 Escuela de Defensa Personal - Todos los derechos reservados</p>
   </footer>
+  <script src="/js/script.js"></script>
 </body>
 </html>
