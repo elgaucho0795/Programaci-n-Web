@@ -41,6 +41,10 @@ nav a:hover {
 }
 
 /* ========== SECCIONES ========== */
+.carru {
+    text-align: center;
+}
+
 .contenido {
     padding: 40px;
     max-width: 1000px;
